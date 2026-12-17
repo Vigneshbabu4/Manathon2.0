@@ -2,10 +2,12 @@
 
 ## HUB-B12 team members
 
-- Bandi Ashok
-- Goriparthi Pavithra Durga
-- Sanapalli Vikas
-- Guthi Vignesh Babu
+| Team member | Work |
+| --- | --- |
+| Bandi Ashok | Prototype building |
+| Goriparthi Pavithra Durga | EDA, Cleaning |
+| Sanapalli Vikas | Model comparison and cost, Prototype building |
+| Guthi Vignesh Babu | Cleaning, Model comparison and cost |
 
 ## Run the dashboard
 
