@@ -1,18 +1,15 @@
-# Shiftwatch | UC03
-
 ## HUB-B12 team members
-
 | Team member | Work |
 | --- | --- |
 | Bandi Ashok | Prototype building |
 | Goriparthi Pavithra Durga | EDA, Cleaning |
 | Sanapalli Vikas | Model comparison and cost, Prototype building |
 | Guthi Vignesh Babu | Cleaning, Model comparison and cost |
-# Manathon – AI-Powered Project
+# Manathon HUB-B12 – AI-Powered Project
 
 ## Project Overview
 
-Manathon is a web-based application developed to address a real-world problem through technology and intelligent solutions. The project focuses on providing a simple, interactive, and user-friendly platform where users can explore its functionality and obtain useful insights through an organized workflow.
+HUB-B12 is a web-based application developed to address a real-world problem through technology and intelligent solutions. The project focuses on providing a simple, interactive, and user-friendly platform where users can explore its functionality and obtain useful insights through an organized workflow.
 
 The application is built using Python and Streamlit, providing an interactive web interface for accessing the project's features and presenting results in an understandable format.
 
