@@ -8,15 +8,53 @@
 | Goriparthi Pavithra Durga | EDA, Cleaning |
 | Sanapalli Vikas | Model comparison and cost, Prototype building |
 | Guthi Vignesh Babu | Cleaning, Model comparison and cost |
+# Manathon – AI-Powered Project
 
-## Run the dashboard
+## Project Overview
 
-Double-click Start.cmd. Keep the terminal open while using the dashboard. Ctrl+C stops the server. The app works from the saved model and evaluation files.
+Manathon is a web-based application developed to address a real-world problem through technology and intelligent solutions. The project focuses on providing a simple, interactive, and user-friendly platform where users can explore its functionality and obtain useful insights through an organized workflow.
 
-For a fresh setup use Python 3.11 and run python -m pip install -r requirements.txt. Open Reliability.ipynb in Jupyter or VS Code with that interpreter. Run all cells from this directory. The original JSON is read from Downloads/21836364-UC03_Manufacturing or from beside the notebook. Restart Streamlit after retraining. Only load trusted local joblib files.
+The application is built using Python and Streamlit, providing an interactive web interface for accessing the project's features and presenting results in an understandable format.
 
-- audit.parquet maps input row order to reconciliation status. deliveries.parquet contains parsed values and patch summaries. Exact repeats are assessed on these parsed fields.
-- analytical.parquet holds eligible observations and features. Filter known before evaluating outcomes. Times are UTC.
-- validation.csv compares the models. decisions.parquet includes the full held-out ranking by day with retrospective labels. Only inspect=True uses capacity.
-- Predict action replaces one reading set in the historical batch. It never issues a work order. The risk threshold assumes the PDF costs and no additional constraints.
-- Sponsor.md summarizes the simulated trial. The separate Business_Context.json was unavailable. Site routing and group cutoffs are assumptions.
+## Live Application
+
+Explore the deployed application:
+
+https://manathonb12vb.streamlit.app/
+
+## Technology Stack
+
+- **Programming Language:** Python
+- **Frontend & Web Interface:** Streamlit
+- **Deployment:** Streamlit Community Cloud
+
+## Key Highlights
+
+- Interactive and user-friendly web application.
+- Simple and accessible interface.
+- Python-based application development.
+- Web-based deployment for easy accessibility.
+- Designed to address a practical problem through technology.
+
+## Getting Started
+
+To run the application locally:
+
+1. Clone the project repository.
+2. Install the required dependencies.
+3. Configure the necessary project files.
+4. Run the Streamlit application.
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Acknowledgements
+
+This project represents an opportunity to apply technical knowledge, explore practical problem-solving, and gain hands-on experience in application development and deployment.
+
+---
+
+**Project Status:** Deployed  
+**Live Demo:** https://manathonb12vb.streamlit.app/
